@@ -18,7 +18,7 @@ app.use(bodyParser.urlencoded({ extended: true }));
 app.use(express.static("public"));
 
 let items = [
-  { id: 1, title: "Testing" },
+  { id: 1, title: "Write Code" },
   { id: 2, title: "Complete Daily Chores" },
   { id: 3, title: "Workout"},
 ];
